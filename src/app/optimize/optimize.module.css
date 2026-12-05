@@ -1,0 +1,20 @@
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: 100%; margin-top: 8px; }
+.card { border: 1px solid #353044; border-radius: 24px; overflow: hidden; background: #12121c; box-shadow: 0 18px 45px #0003; transition: border-color .25s, transform .25s; }
+.card:hover { border-color: #a76638; transform: translateY(-4px); }
+.imageArea { position: relative; display: grid; place-items: center; height: 220px; overflow: hidden; background: radial-gradient(ellipse at 30% 30%, #ff8d2920, transparent 65%), linear-gradient(145deg, #211b26, #121a2c); border-bottom: 1px solid #ffffff0c; }
+.card:nth-child(2) .imageArea { background: radial-gradient(ellipse at 70% 30%, #00d4ff20, transparent 65%), linear-gradient(145deg, #161a29, #19142a); }
+.badge { position: absolute; top: 18px; left: 18px; padding: 6px 10px; border: 1px solid #ffffff25; border-radius: 99px; font-size: 10px; font-weight: 700; letter-spacing: .13em; color: #ded8e9; background: #0a0a0f80; }
+.imagePlaceholder { display: flex; flex-direction: column; align-items: center; gap: 12px; font-size: 13px; color: #b6afc5; z-index: 1; }
+.imagePlaceholder svg { color: #ffc18c; }
+.card:nth-child(2) .imagePlaceholder svg { color: #8edfff; }
+.number { position: absolute; bottom: -36px; right: 8px; font-size: 150px; font-weight: 900; line-height: 1; color: #ffffff04; }
+.content { padding: 26px; }
+.eyebrow { display: flex; align-items: center; gap: 6px; color: #f1b57f; font-size: 10px; font-weight: 700; letter-spacing: .13em; }
+.content h2 { font-size: 25px; line-height: 1.3; color: #f0f0f5; font-weight: 800; margin: 12px 0; }
+.description { color: #b9b4c8; font-size: 14px; line-height: 1.7; }
+.bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid #ffffff12; margin-top: 28px; padding-top: 22px; }
+.priceLabel { color: #aca5ba; font-size: 10px; letter-spacing: .14em; font-weight: 700; }
+.price { color: #ded9e8; font-size: 15px; font-weight: 600; margin-top: 4px; }
+.button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 16px; border: 1px solid #50404b; border-radius: 12px; background: #2a2026; color: #d6bcc0; font-size: 12px; font-weight: 700; cursor: not-allowed; }
+@media (max-width: 640px) { .grid { grid-template-columns: minmax(0, 1fr); gap: 20px; } .content { padding: 22px; } }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }

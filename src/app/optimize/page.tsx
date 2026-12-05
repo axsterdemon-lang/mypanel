@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { ImagePlus, ArrowRight, Sparkles } from 'lucide-react';
+import styles from './optimize.module.css';
 
 export const metadata: Metadata = {
   title: 'Optimize | Axster Panels',
@@ -19,6 +21,29 @@ export default function OptimizePage() {
         <section className="w-full rounded-3xl border border-border bg-card/80 p-8 shadow-2xl backdrop-blur sm:p-12" aria-labelledby="optimize-title">
           <p className="mb-5 text-xs font-bold uppercase tracking-widest text-primary">Axster Panels · Optimize</p>
           <h1 id="optimize-title" className="text-4xl font-extrabold text-foreground sm:text-6xl">Optimize<span className="text-electric">.</span></h1>
+        </section>
+        <section className={styles.grid} aria-label="Optimize products">
+          {['01', '02'].map((number) => (
+            <article key={number} className={styles.card} aria-labelledby={`optimize-${number}`}>
+              <div className={styles.imageArea}>
+                <span className={styles.badge}>OPTIMIZE / {number}</span>
+                <div className={styles.imagePlaceholder}>
+                  <ImagePlus size={32} strokeWidth={1.4} aria-hidden="true" />
+                  <span>Image coming soon</span>
+                </div>
+                <span className={styles.number} aria-hidden="true">{number}</span>
+              </div>
+              <div className={styles.content}>
+                <p className={styles.eyebrow}><Sparkles size={13} aria-hidden="true" /> OPTIMIZE COLLECTION</p>
+                <h2 id={`optimize-${number}`}>Optimize {number}</h2>
+                <p className={styles.description}>Product details will be added soon.</p>
+                <div className={styles.bottom}>
+                  <div><span className={styles.priceLabel}>PRICE</span><p className={styles.price}>Coming soon</p></div>
+                  <button type="button" className={styles.button} disabled>Coming soon <ArrowRight size={15} aria-hidden="true" /></button>
+                </div>
+              </div>
+            </article>
+          ))}
         </section>
       </main>
       <Footer />

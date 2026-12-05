@@ -51,6 +51,13 @@ export default function HeroSection() {
           <div className="space-y-3">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted-foreground">Choose your platform</p>
             <div className="flex flex-wrap gap-3" role="group" aria-label="Choose your device">
+              <Link
+                href="/optimize"
+                className="inline-flex items-center gap-2 rounded-xl border border-border bg-card/80 px-4 py-3 text-sm font-bold text-muted-foreground transition-all duration-200 hover:border-primary/60 hover:text-foreground"
+              >
+                <Icon name="BoltIcon" size={17} />
+                Optimize
+              </Link>
               {devices.map((item, index) => (
                 <button
                   key={item.id}

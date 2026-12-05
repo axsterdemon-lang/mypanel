@@ -36,6 +36,13 @@
 .apkOption:has(input:checked) .optionBody { color: #fff; }
 .apkOption:has(input:checked) svg { color: #f0c5ff; }
 .apkOption:has(input:focus-visible) { outline: 3px solid #f0c5ff; outline-offset: 4px; }
+.trialDetails { margin-top: 18px; padding: 22px; border: 1px solid #6e4385; border-radius: 16px; background: linear-gradient(135deg, #291835, #18121f); }
+.trialTitle { color: #efc4ff; font-size: 12px; font-weight: 800; letter-spacing: .12em; margin-bottom: 14px; }
+.trialDetails p[lang] { color: #e0d6e8; font-size: 15px; line-height: 1.95; }
+.trialContact { margin-top: 14px; color: #c6bbd1; font-size: 13px; font-variant-numeric: tabular-nums; }
+.getNow { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; margin-top: 20px; padding: 14px 20px; border: 1px solid #df9dff; border-radius: 12px; background: linear-gradient(115deg, #7426b1, #9b2eb7); color: #fff; font-weight: 800; font-size: 14px; letter-spacing: .06em; box-shadow: 0 8px 25px #a72ee030; }
+.getNow:hover { background: linear-gradient(115deg, #8735c5, #ae39c9); }
+.getNow:focus-visible { outline: 3px solid #f0c5ff; outline-offset: 4px; }
 @media (max-width: 360px) { .optionGrid { grid-template-columns: minmax(0, 1fr); } .apkOption { min-height: 76px; } .optionBody { flex-direction: row; align-items: center; } }
 .button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 16px; border: 1px solid #50404b; border-radius: 12px; background: #2a2026; color: #d6bcc0; font-size: 12px; font-weight: 700; cursor: not-allowed; }
 @media (max-width: 640px) { .grid { grid-template-columns: minmax(0, 1fr); gap: 20px; } .content { padding: 22px; } }

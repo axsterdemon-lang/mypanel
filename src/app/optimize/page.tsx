@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { ImagePlus, ArrowRight, Sparkles } from 'lucide-react';
+import { ImagePlus, ArrowRight, Sparkles, Download, Crown } from 'lucide-react';
 import styles from './optimize.module.css';
 
 export const metadata: Metadata = {
@@ -57,10 +57,24 @@ export default function OptimizePage() {
                     ))}
                   </ul>
                 ) : <p className={styles.description}>Product details will be added soon.</p>}
-                <div className={styles.bottom}>
+                {number === '01' ? (
+                  <fieldset className={styles.apkOptions}>
+                    <legend>GET APK</legend>
+                    <div className={styles.optionGrid}>
+                      <label className={styles.apkOption}>
+                        <input type="radio" name="vip-optimizer-plan" value="trial" />
+                        <span className={styles.optionBody}><Download size={20} aria-hidden="true" /><span>GET TRIAL</span></span>
+                      </label>
+                      <label className={styles.apkOption}>
+                        <input type="radio" name="vip-optimizer-plan" value="lifetime" />
+                        <span className={styles.optionBody}><Crown size={20} aria-hidden="true" /><span>BUY LIFE TIME</span></span>
+                      </label>
+                    </div>
+                  </fieldset>
+                ) : <div className={styles.bottom}>
                   <div><span className={styles.priceLabel}>PRICE</span><p className={styles.price}>Coming soon</p></div>
                   <button type="button" className={styles.button} disabled>Coming soon <ArrowRight size={15} aria-hidden="true" /></button>
-                </div>
+                </div>}
               </div>
             </article>
           ))}

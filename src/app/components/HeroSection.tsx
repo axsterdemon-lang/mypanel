@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import AppImage from '@/components/ui/AppImage';
-import { ArrowRight, Check, Monitor, Smartphone, Zap } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Check, MessageCircle, Monitor, Smartphone, Zap } from 'lucide-react';
 import styles from './HeroSection.module.css';
 
 const devices = [
@@ -48,6 +48,11 @@ export default function HeroSection() {
               <Link href={devices[activeDevice].href} className={styles.openProducts}>Open Products <span><ArrowRight size={18} aria-hidden="true" /></span></Link>
             </div>
           </div>
+          <a href="https://whatsapp.com/channel/0029VbA6IELDuMRhuzbGE727" target="_blank" rel="noopener noreferrer" className={styles.channelButton}>
+            <MessageCircle size={20} aria-hidden="true" />
+            <span>Join WhatsApp Channel</span>
+            <ArrowUpRight size={17} aria-hidden="true" />
+          </a>
         </div>
       </div>
     </section>

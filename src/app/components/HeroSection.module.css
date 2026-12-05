@@ -86,6 +86,12 @@
 .openProducts > span { display: grid; place-items: center; width: 33px; height: 33px; border-radius: 9px; background: #38203710; }
 .openProducts:hover { transform: translateY(-2px); box-shadow: 0 8px 28px #f8c5bf35; }
 .platform:focus-visible, .openProducts:focus-visible { outline: 3px solid #f5d1fa; outline-offset: 4px; }
+.channelButton { display: flex; align-items: center; justify-content: center; gap: 11px; width: 100%; min-height: 50px; margin-top: -10px; padding: 13px 20px; border: 1px solid #67eaa56b; border-radius: 14px; background: linear-gradient(115deg, #0d382dcc, #122b2acc); color: #dbffe9; font-size: 13px; font-weight: 750; backdrop-filter: blur(12px); box-shadow: inset 0 1px 0 #b7ffd617, 0 8px 28px #0002; transition: background .2s, border-color .2s, transform .2s; }
+.channelButton > svg:first-child { color: #72edaa; }
+.channelButton > svg:last-child { margin-left: auto; color: #8ddcb0; }
+.channelButton > span { flex: 1; text-align: left; }
+.channelButton:hover { border-color: #8dffc4; background: linear-gradient(115deg, #14513fcc, #163d35cc); transform: translateY(-2px); }
+.channelButton:focus-visible { outline: 3px solid #b5ffd6; outline-offset: 4px; }
 
 @media (max-width: 1000px) and (min-width: 761px) { .content { width: 68%; } }
 
@@ -109,6 +115,6 @@
 @media (prefers-reduced-motion: reduce) {
   .backgroundImage { animation: none; transform: none; }
   .artwork { translate: none; transition: none; }
-  .platform, .openProducts { transition: none; }
-  .platform:hover, .openProducts:hover { transform: none; }
+  .platform, .openProducts, .channelButton { transition: none; }
+  .platform:hover, .openProducts:hover, .channelButton:hover { transform: none; }
 }

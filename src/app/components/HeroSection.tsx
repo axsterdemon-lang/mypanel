@@ -3,17 +3,18 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import AppImage from '@/components/ui/AppImage';
-import { ArrowRight, ArrowUpRight, Check, Monitor, Smartphone, Zap } from 'lucide-react';
+import { ArrowRight, Check, Monitor, Smartphone, Zap } from 'lucide-react';
 import styles from './HeroSection.module.css';
 
 const devices = [
-  { id: 'android', label: 'Android', icon: Smartphone, caption: 'Mobile panels' },
-  { id: 'ios', label: 'iOS', icon: Smartphone, caption: 'Apple devices' },
-  { id: 'pc', label: 'PC', icon: Monitor, caption: 'Desktop panels' },
+  { id: 'optimize', label: 'Optimize', icon: Zap, caption: 'Fine-tune your play', href: '/optimize' },
+  { id: 'android', label: 'Android panels', icon: Smartphone, caption: 'Mobile panels', href: '/products' },
+  { id: 'ios', label: 'iOS panels', icon: Smartphone, caption: 'Apple devices', href: '/products' },
+  { id: 'pc', label: 'PC panels', icon: Monitor, caption: 'Desktop panels', href: '/products' },
 ];
 
 export default function HeroSection() {
-  const [activeDevice, setActiveDevice] = useState(0);
+  const [activeDevice, setActiveDevice] = useState(1);
 
   return (
     <section className={styles.hero} data-depth-background>
@@ -33,14 +34,10 @@ export default function HeroSection() {
           <div className={styles.platformPanel}>
             <div className={styles.panelHeading}><p>CHOOSE YOUR PLATFORM</p><span>01 — 04</span></div>
             <div className={styles.platforms} role="group" aria-label="Choose your platform">
-              <Link href="/optimize" className={`${styles.platform} ${styles.optimize}`}>
-                <div className={styles.tileTop}><Zap size={21} aria-hidden="true" /><ArrowUpRight size={14} aria-hidden="true" /></div>
-                <span className={styles.platformName}>Optimize</span><span className={styles.platformCaption}>Fine-tune your play</span>
-              </Link>
               {devices.map((device, index) => {
                 const DeviceIcon = device.icon;
                 const selected = activeDevice === index;
-                return <button key={device.id} type="button" aria-pressed={selected} onClick={() => setActiveDevice(index)} className={`${styles.platform} ${selected ? styles.selected : ''}`}>
+                return <button key={device.id} type="button" aria-pressed={selected} onClick={() => setActiveDevice(index)} className={`${styles.platform} ${device.id === 'optimize' ? styles.optimize : ''} ${selected ? styles.selected : ''}`}>
                   <span className={styles.tileTop}><DeviceIcon size={21} aria-hidden="true" /><span className={styles.selectionMark} aria-hidden="true">{selected ? <Check size={11} strokeWidth={3} /> : null}</span></span>
                   <span className={styles.platformName}>{device.label}</span><span className={styles.platformCaption}>{device.caption}</span>
                 </button>;
@@ -48,7 +45,7 @@ export default function HeroSection() {
             </div>
             <div className={styles.panelBottom}>
               <p className={styles.selectionText} aria-live="polite"><span aria-hidden="true" />{devices[activeDevice].label} selected</p>
-              <Link href="/products" className={styles.openProducts}>Open Products <span><ArrowRight size={18} aria-hidden="true" /></span></Link>
+              <Link href={devices[activeDevice].href} className={styles.openProducts}>Open Products <span><ArrowRight size={18} aria-hidden="true" /></span></Link>
             </div>
           </div>
         </div>

@@ -31,7 +31,11 @@ export default function OptimizePage() {
         </Link>
         <section className="w-full rounded-3xl border border-border bg-card/80 p-8 shadow-2xl backdrop-blur sm:p-12" aria-labelledby="optimize-title">
           <p className="mb-5 text-xs font-bold uppercase tracking-widest text-primary">Axster Panels · Optimize</p>
-          <h1 id="optimize-title" className="text-4xl font-extrabold text-foreground sm:text-6xl">Optimize<span className="text-electric">.</span></h1>
+          <h1 id="optimize-title" className={styles.heroTitle}><span>FREE AIM SENSI</span> <span>&amp; LAG FIX</span></h1>
+          <p className={styles.heroSubtitle}><span lang="si">නොමිලේ බාගත කරගන්න</span> <span className={styles.downloadLabel}>(FREE DOWNLOAD)</span> <span className={styles.heroDash}>—</span> <span className={styles.safeLabel}>100% WORKING &amp; SAFE</span></p>
+          <ul className={styles.heroFeatures} aria-label="Optimization features">
+            {['RAM Boost', 'Touch Drag Assist', 'Sensi Calibration', 'Non-Root Safe'].map((feature) => <li key={feature}>{feature}</li>)}
+          </ul>
         </section>
         <section className={styles.grid} aria-label="Optimize products">
           {['01', '02'].map((number) => (

@@ -27,7 +27,7 @@ export default function OptimizePage() {
           {['01', '02'].map((number) => (
             <article key={number} className={styles.card} aria-labelledby={`optimize-${number}`}>
               <div className={styles.imageArea}>
-                {number === '01' && <Image src="/assets/images/optimize-01-gaming.png" alt="Battle royale gaming artwork with a silver-haired fighter and orange and cyan lighting" fill sizes="(max-width: 640px) 100vw, 480px" className={styles.productImage} />}
+                {number === '01' && <Image src="/assets/images/optimize-01-axster-999.png" alt="Axster 999 red and black Free Fire gaming poster with an Alok character" fill sizes="(max-width: 640px) 100vw, 480px" className={styles.productImage} />}
                 <span className={styles.badge}>OPTIMIZE / {number}</span>
                 {number !== '01' && <div className={styles.imagePlaceholder}>
                   <ImagePlus size={32} strokeWidth={1.4} aria-hidden="true" />

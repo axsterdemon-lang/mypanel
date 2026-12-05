@@ -23,7 +23,13 @@ const vipDetails = [
 
 export default function OptimizePage() {
   return (
-    <div className="flex min-h-screen flex-col bg-background" style={{ backgroundImage: 'radial-gradient(ellipse at 80% 15%, rgba(0, 212, 255, .1), transparent 50%), radial-gradient(ellipse at 15% 35%, rgba(255, 107, 0, .1), transparent 50%)' }}>
+    <div className={`${styles.pageScene} flex min-h-screen flex-col`} data-depth-background>
+      <div className={styles.sceneBackdrop} aria-hidden="true">
+        <div className={styles.sceneMotion}>
+          <Image src="/assets/images/optimize-samurai-background.png" alt="" fill priority sizes="100vw" className={styles.sceneImage} />
+        </div>
+      </div>
+      <div className={styles.sceneOverlay} aria-hidden="true" />
       <Header />
       <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col items-start gap-6 px-6 pb-24 pt-32 sm:pt-40">
         <Link href="/" className="text-sm font-bold text-muted-foreground transition-colors hover:text-foreground">

@@ -1,4 +1,21 @@
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 24px; width: 100%; margin-top: 8px; }
+.pageScene { position: relative; isolation: isolate; background: #050d1c; overflow-x: clip; }
+.sceneBackdrop { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+.sceneMotion { position: absolute; inset: -24px; translate: var(--depth-x, 0px) var(--depth-y, 0px); transition: translate 1.8s ease-out; }
+.sceneImage { object-fit: cover; object-position: 70% center; filter: saturate(.8) brightness(.8); transform-origin: 72% 40%; animation: optimizeDepth 32s ease-in-out infinite; animation-play-state: var(--background-play, paused); }
+.sceneOverlay { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, #03132ac4, #082b504d 65%, #06152b66), linear-gradient(180deg, #050b1873, #040c1866 60%, #030916b3); }
+@keyframes optimizeDepth {
+  0%, 100% { transform: perspective(1600px) scale(1.045) translate3d(-.35%, -.2%, 0) rotateY(-.7deg); }
+  50% { transform: perspective(1600px) scale(1.085) translate3d(.4%, .25%, 0) rotateY(.7deg); }
+}
+@media (max-width: 640px) {
+  .sceneImage { object-position: 76% center; animation-duration: 38s; }
+  .sceneOverlay { background: linear-gradient(180deg, #06162a73, #04142d99), linear-gradient(90deg, #031129a6, #082b504d); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sceneImage { animation: none; transform: none; }
+  .sceneMotion { translate: none; transition: none; }
+}
 .heroTitle { max-width: 800px; font-size: clamp(30px, 5vw, 58px); font-weight: 900; line-height: 1.15; letter-spacing: -.035em; text-wrap: balance; }
 .heroTitle > span:first-child { color: #78e6ff; text-shadow: 0 0 32px #29c7ef22; }
 .heroTitle > span:last-child { color: #df9bff; text-shadow: 0 0 32px #c664ef22; }

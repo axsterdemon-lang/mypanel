@@ -8,8 +8,9 @@ import Icon from '@/components/ui/AppIcon';
 const navLinks = [
 { label: 'Home', href: '/' },
 { label: 'Products', href: '/products' },
-{ label: 'How It Works', href: '#how-it-works' },
-{ label: 'Reviews', href: '#reviews' },
+{ label: 'Explore', href: '/explore' },
+{ label: 'How It Works', href: '/explore#how-it-works' },
+{ label: 'Reviews', href: '/explore#reviews' },
 { label: 'My Order', href: '/order-confirmation' }];
 
 

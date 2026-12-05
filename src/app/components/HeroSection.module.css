@@ -41,7 +41,7 @@
   position: relative;
   max-width: 1280px;
   margin: auto;
-  padding: 64px 32px 100px;
+  padding: 32px 32px 76px;
   min-height: calc(100svh - 80px);
   display: flex;
   align-items: center;
@@ -50,7 +50,13 @@
 .content {
   width: 54%;
   max-width: 660px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
 }
+
+.title { font-size: clamp(2.2rem, 5.3vw, 4.1rem); color: #f0f0f5; line-height: 1.05; font-weight: 800; letter-spacing: -.03em; }
 
 .content p, .content > a, .content > div:last-of-type {
   color: #d1ceda;
@@ -62,7 +68,7 @@
   .overlay {
     background: linear-gradient(90deg, rgba(7, 7, 14, .78), rgba(7, 7, 14, .42)), linear-gradient(0deg, #0a0a0f, transparent 55%);
   }
-  .container { padding: 48px 20px 90px; }
+  .container { padding: 28px 20px 86px; }
   .content { width: 100%; max-width: 560px; }
 }
 

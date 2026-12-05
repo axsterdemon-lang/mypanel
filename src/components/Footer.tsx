@@ -6,7 +6,8 @@ import Icon from '@/components/ui/AppIcon';
 const footerLinks = [
 { label: 'Home', href: '/' },
 { label: 'Products', href: '/products' },
-{ label: 'How It Works', href: '/#how-it-works' },
+{ label: 'Explore', href: '/explore' },
+{ label: 'How It Works', href: '/explore#how-it-works' },
 { label: 'Return / Refund Policy', href: '/refund-policy' },
 { label: 'Privacy Policy', href: '/privacy-policy' },
 { label: 'Terms & Conditions', href: '/terms-and-conditions' }];

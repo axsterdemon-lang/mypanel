@@ -60,9 +60,9 @@
 .brandPill > span:first-child { width: 5px; height: 5px; border-radius: 50%; background: #ffbc95; box-shadow: 0 0 12px #ff805d; }
 .pillDivider { color: #a38ba6; }
 .kicker { color: #c6b6cd; font-size: 10px; font-weight: 650; letter-spacing: .22em; margin-bottom: 14px; }
-.title { font-size: clamp(2.2rem, 4.6vw, 3.85rem); color: #fcf4ee; line-height: 1.08; font-weight: 850; letter-spacing: -.045em; }
-.warmText { background: linear-gradient(110deg, #fff2da, #ffb198 65%, #e88cc7); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.outlineText { color: #e6c9ed; font-weight: 500; letter-spacing: -.04em; }
+.title { font-size: clamp(2.2rem, 4.6vw, 3.85rem); color: #fff; line-height: 1.08; font-weight: 850; letter-spacing: -.045em; text-shadow: 0 3px 16px #000b; }
+.warmText { color: #ffe14a; text-shadow: 0 0 26px #ffd00040, 0 3px 14px #0009; }
+.outlineText { color: #fff9d9; font-weight: 800; letter-spacing: -.04em; text-shadow: 0 0 22px #ffe04a26, 0 3px 16px #000b; }
 .description { color: #d0c5d4; font-size: 14px; line-height: 1.8; max-width: 490px; margin-top: 20px; }
 .platformPanel { width: 100%; padding: 20px; border: 1px solid #e6b9ff2b; border-radius: 24px; background: linear-gradient(140deg, #261e3099, #0f0c18cc); backdrop-filter: blur(20px); box-shadow: 0 24px 70px #0004, inset 0 1px 0 #ffffff0c; }
 .panelHeading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }

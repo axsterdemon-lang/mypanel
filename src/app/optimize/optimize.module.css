@@ -15,6 +15,12 @@
 .eyebrow { display: flex; align-items: center; gap: 6px; color: #f1b57f; font-size: 10px; font-weight: 700; letter-spacing: .13em; }
 .content h2 { font-size: 25px; line-height: 1.3; color: #f0f0f5; font-weight: 800; margin: 12px 0; }
 .description { color: #b9b4c8; font-size: 14px; line-height: 1.7; }
+.features { display: grid; gap: 16px; padding: 0; margin: 24px 0 0; list-style: none; }
+.features li { display: flex; align-items: flex-start; gap: 12px; }
+.features li > div { min-width: 0; }
+.featureDot { flex: 0 0 6px; width: 6px; height: 6px; margin-top: 8px; border-radius: 50%; background: #d67eff; box-shadow: 0 0 10px #d67eff55; }
+.features strong { color: #eee5f6; font-size: 14px; line-height: 1.6; font-weight: 700; overflow-wrap: anywhere; }
+.features p { color: #c2bace; margin-top: 5px; font-size: 14px; line-height: 1.9; overflow-wrap: anywhere; }
 .bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid #ffffff12; margin-top: 28px; padding-top: 22px; }
 .priceLabel { color: #aca5ba; font-size: 10px; letter-spacing: .14em; font-weight: 700; }
 .price { color: #ded9e8; font-size: 15px; font-weight: 600; margin-top: 4px; }

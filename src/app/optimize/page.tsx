@@ -11,6 +11,15 @@ export const metadata: Metadata = {
   description: 'The Optimize section of Axster Panels.',
 };
 
+const vipDetails = [
+  { title: '10X Ultra Performance', text: 'Free Tool එකට වඩා 10 ගුණයක සුමට ක්‍රියාකාරීත්වය' },
+  { title: 'Ultra 90 FPS & 120 FPS Unlocker', text: 'Frame Drops බිංදුවටම අඩු කිරීම' },
+  { title: 'Auto Headshot & Precision Drag Assist', text: 'ඉලක්කය සෘජුවම Head එකට Lock වීම' },
+  { title: '100% Anti-Blacklist & Safe Memory Bypass', text: 'Main ID එකට 100% ආරක්ෂිතයි' },
+  { title: 'Floating Crosshair', text: 'කුඩා තිර සඳහා Floating Target Lock' },
+  { title: '24/7 VIP Admin Support', text: 'නොමිලේ AnyDesk / TeamViewer Live Setup සහාය' },
+];
+
 export default function OptimizePage() {
   return (
     <div className="flex min-h-screen flex-col bg-background" style={{ backgroundImage: 'radial-gradient(ellipse at 80% 15%, rgba(0, 212, 255, .1), transparent 50%), radial-gradient(ellipse at 15% 35%, rgba(255, 107, 0, .1), transparent 50%)' }}>
@@ -37,8 +46,17 @@ export default function OptimizePage() {
               </div>
               <div className={styles.content}>
                 <p className={styles.eyebrow}><Sparkles size={13} aria-hidden="true" /> OPTIMIZE COLLECTION</p>
-                <h2 id={`optimize-${number}`}>Optimize {number}</h2>
-                <p className={styles.description}>Product details will be added soon.</p>
+                <h2 id={`optimize-${number}`}>{number === '01' ? 'VIP OPTIMIZER V0.1' : `Optimize ${number}`}</h2>
+                {number === '01' ? (
+                  <ul className={styles.features} aria-label="VIP Optimizer product details">
+                    {vipDetails.map((detail) => (
+                      <li key={detail.title}>
+                        <span className={styles.featureDot} aria-hidden="true" />
+                        <div><strong>{detail.title}</strong><p lang="si">{detail.text}</p></div>
+                      </li>
+                    ))}
+                  </ul>
+                ) : <p className={styles.description}>Product details will be added soon.</p>}
                 <div className={styles.bottom}>
                   <div><span className={styles.priceLabel}>PRICE</span><p className={styles.price}>Coming soon</p></div>
                   <button type="button" className={styles.button} disabled>Coming soon <ArrowRight size={15} aria-hidden="true" /></button>

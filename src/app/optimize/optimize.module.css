@@ -1,9 +1,10 @@
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: 100%; margin-top: 8px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 24px; width: 100%; margin-top: 8px; }
 .productImage { object-fit: contain; object-position: center; background: #0c080b; }
 .badge { z-index: 2; backdrop-filter: blur(8px); }
 .card { border: 1px solid #353044; border-radius: 24px; overflow: hidden; background: #12121c; box-shadow: 0 18px 45px #0003; transition: border-color .25s, transform .25s; }
 .card:hover { border-color: #a76638; transform: translateY(-4px); }
 .imageArea { position: relative; display: grid; place-items: center; height: 220px; overflow: hidden; background: radial-gradient(ellipse at 30% 30%, #ff8d2920, transparent 65%), linear-gradient(145deg, #211b26, #121a2c); border-bottom: 1px solid #ffffff0c; }
+.posterArea { height: auto; aspect-ratio: 941 / 1672; background: #11051c; }
 .card:nth-child(2) .imageArea { background: radial-gradient(ellipse at 70% 30%, #00d4ff20, transparent 65%), linear-gradient(145deg, #161a29, #19142a); }
 .badge { position: absolute; top: 18px; left: 18px; padding: 6px 10px; border: 1px solid #ffffff25; border-radius: 99px; font-size: 10px; font-weight: 700; letter-spacing: .13em; color: #ded8e9; background: #0a0a0f80; }
 .imagePlaceholder { display: flex; flex-direction: column; align-items: center; gap: 12px; font-size: 13px; color: #b6afc5; z-index: 1; }

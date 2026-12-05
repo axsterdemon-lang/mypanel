@@ -26,9 +26,9 @@ export default function OptimizePage() {
         <section className={styles.grid} aria-label="Optimize products">
           {['01', '02'].map((number) => (
             <article key={number} className={styles.card} aria-labelledby={`optimize-${number}`}>
-              <div className={styles.imageArea}>
-                {number === '01' && <Image src="/assets/images/optimize-01-axster-999.png" alt="Axster 999 red and black Free Fire gaming poster with an Alok character" fill sizes="(max-width: 640px) 100vw, 480px" className={styles.productImage} />}
-                <span className={styles.badge}>OPTIMIZE / {number}</span>
+              <div className={`${styles.imageArea} ${number === '01' ? styles.posterArea : ''}`}>
+                {number === '01' && <Image src="/assets/images/optimize-01-axster-purple.png" alt="AXSTER 999 purple gaming poster featuring a masked character, app previews and feature labels" fill sizes="(max-width: 640px) 100vw, 480px" className={styles.productImage} />}
+                {number !== '01' && <span className={styles.badge}>OPTIMIZE / {number}</span>}
                 {number !== '01' && <div className={styles.imagePlaceholder}>
                   <ImagePlus size={32} strokeWidth={1.4} aria-hidden="true" />
                   <span>Image coming soon</span>

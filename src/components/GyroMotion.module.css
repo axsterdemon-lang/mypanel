@@ -1,7 +1,0 @@
-.control:empty { display: none; }
-.control { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 15px; border: 1px solid #c9ade660; border-radius: 999px; background: #1d1830bf; color: #f2e6ff; font-size: 12px; font-weight: 650; backdrop-filter: blur(12px); cursor: pointer; }
-.button[aria-pressed=true] { border-color: #8edcff; color: #c5efff; background: #143047d9; }
-.button:focus-visible { outline: 3px solid #c5efff; outline-offset: 3px; }
-.button:disabled { cursor: wait; opacity: .7; }
-.status { color: #d4cbe1; max-width: 290px; font-size: 11px; line-height: 1.6; }

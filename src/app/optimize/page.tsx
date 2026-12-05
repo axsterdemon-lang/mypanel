@@ -6,7 +6,6 @@ import Footer from '@/components/Footer';
 import { ImagePlus, ArrowRight, Sparkles } from 'lucide-react';
 import ApkOptions from './ApkOptions';
 import styles from './optimize.module.css';
-import GyroMotion from '@/components/GyroMotion';
 
 export const metadata: Metadata = {
   title: 'Optimize | Axster Panels',
@@ -36,7 +35,6 @@ export default function OptimizePage() {
         <Link href="/" className="text-sm font-bold text-muted-foreground transition-colors hover:text-foreground">
           Back to home
         </Link>
-        <GyroMotion />
         <section className="w-full rounded-3xl border border-border bg-card/80 p-8 shadow-2xl backdrop-blur sm:p-12" aria-labelledby="optimize-title">
           <p className="mb-5 text-xs font-bold uppercase tracking-widest text-primary">Axster Panels · Optimize</p>
           <h1 id="optimize-title" className={styles.heroTitle}><span>FREE AIM SENSI</span> <span>&amp; LAG FIX</span></h1>

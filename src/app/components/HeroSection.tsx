@@ -5,6 +5,7 @@ import Link from 'next/link';
 import AppImage from '@/components/ui/AppImage';
 import { ArrowRight, Check, Monitor, Smartphone, Zap } from 'lucide-react';
 import styles from './HeroSection.module.css';
+import GyroMotion from '@/components/GyroMotion';
 
 const devices = [
   { id: 'optimize', label: 'Optimize', icon: Zap, caption: 'Fine-tune your play', href: '/optimize' },
@@ -25,6 +26,7 @@ export default function HeroSection() {
       <div className={styles.container}>
         <div className={styles.content}>
           <div className={styles.brandPill}><span aria-hidden="true" /> FIREPANELS <span className={styles.pillDivider} aria-hidden="true">/</span> GAMING STORE</div>
+          <GyroMotion />
           <div className={styles.copy}>
             <p className={styles.kicker}>YOUR GAME. YOUR SETUP. YOUR EDGE.</p>
             <h1 className={styles.title}>LEVEL UP YOUR <span className={styles.warmText}>GAME.</span><br /><span className={styles.outlineText}>PLAY YOUR WAY.</span></h1>

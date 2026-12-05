@@ -3,7 +3,6 @@ import type { Metadata, Viewport } from 'next';
 import '../styles/tailwind.css';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import BackgroundMotion from '@/components/BackgroundMotion';
-import TouchGlow from '@/components/TouchGlow';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -28,7 +27,6 @@ export default function RootLayout({
         {children}
         <WhatsAppFloat />
         <BackgroundMotion />
-        <TouchGlow />
       </body>
     </html>
   );

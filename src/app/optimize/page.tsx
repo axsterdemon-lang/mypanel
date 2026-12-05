@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { ImagePlus, ArrowRight, Sparkles } from 'lucide-react';
@@ -26,12 +27,13 @@ export default function OptimizePage() {
           {['01', '02'].map((number) => (
             <article key={number} className={styles.card} aria-labelledby={`optimize-${number}`}>
               <div className={styles.imageArea}>
+                {number === '01' && <Image src="/assets/images/optimize-01-gaming.png" alt="Battle royale gaming artwork with a silver-haired fighter and orange and cyan lighting" fill sizes="(max-width: 640px) 100vw, 480px" className={styles.productImage} />}
                 <span className={styles.badge}>OPTIMIZE / {number}</span>
-                <div className={styles.imagePlaceholder}>
+                {number !== '01' && <div className={styles.imagePlaceholder}>
                   <ImagePlus size={32} strokeWidth={1.4} aria-hidden="true" />
                   <span>Image coming soon</span>
-                </div>
-                <span className={styles.number} aria-hidden="true">{number}</span>
+                </div>}
+                {number !== '01' && <span className={styles.number} aria-hidden="true">{number}</span>}
               </div>
               <div className={styles.content}>
                 <p className={styles.eyebrow}><Sparkles size={13} aria-hidden="true" /> OPTIMIZE COLLECTION</p>
